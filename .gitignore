@@ -10,6 +10,8 @@ ehthumbs.db
 .env
 .env.local
 .env.*.local
+.env.*
+!.env.example
 *.pem
 *.key
 *.cert
@@ -49,7 +51,9 @@ venv.bak/
 # Testing and Code Quality
 .pytest_cache/
 .pytest-tmp/
+**/pytest-tmp/
 pytest-cache-files-*/
+**/pytest-cache-files-*/
 .coverage
 .coverage.*
 htmlcov/
@@ -70,6 +74,8 @@ lerna-debug.log*
 .pnpm-store/
 frontend/dist/
 frontend/dist-ssr/
+dist/
+dist-ssr/
 *.tsbuildinfo
 
 # Local Databases, Vector Stores, and Caches
